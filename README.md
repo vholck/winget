@@ -22,6 +22,11 @@ git clone https://github.com/vholck/winget; winget install --manifest winget/man
 
 Or download the installer from [Releases](https://github.com/vholck/winget/releases) and run it.
 
+Newer releases have a `.sig` file beside the installer (`<installer>.exe.sig`): the installer's signature
+(ECDSA P-256 over SHA-256, in base64), made where the tool is built. A tool that updates itself checks it against
+the public key built into it before it runs the installer, so a file that did not come from the build is refused.
+You do not need the `.sig` to install by hand or with winget.
+
 ## Tools
 
 | Tool | winget id | What it does |
