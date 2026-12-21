@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+PackageIdentifier: vholck.ScreenWatch
+PackageVersion: 1.4.0
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+Scope: machine
+ElevationRequirement: elevatesSelf
+UpgradeBehavior: install
+ProductCode: '{329A4D22-191A-4CAC-A48C-921141B4698D}_is1'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vholck/winget/releases/download/screenwatch-v1.4.0/ScreenWatch-1.4.0-win-x64-setup.exe
+  InstallerSha256: 7F9E06E20D90BBE75D50B7EC5B26379248AC60BB1C3B0545BD9C87D142126A46
+ManifestType: installer
+ManifestVersion: 1.28.0
